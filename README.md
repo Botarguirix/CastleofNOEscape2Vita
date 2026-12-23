@@ -41,7 +41,7 @@ PS Vita con HENkaku/Enso, VitaShell, `libshacccg.suprx` en `ur0:data/` y unos 60
 
 ### Instalación
 
-1. Instala el VPK.
+1. Instala el VPK de la [última versión](https://github.com/Botarguirix/CastleofNOEscape2Vita/releases).
 2. Copia de tu carpeta de Steam a `ux0:data/cone2/game/`: `data.win`, `Locale.ini` y las carpetas `Music`, `Sounds`, `Patterns` y `Terrains`.
 3. Opcional, para ver el manual desde MANUAL: en el PC (Windows 10 u 11), pasa los PDF de tu copia a imágenes y copia la carpeta `Manual` resultante dentro de `ux0:data/cone2/game/`. Hay 10 idiomas; en español el juego usa el manual inglés.
 
@@ -96,6 +96,6 @@ PS Vita port of **Castle of no Escape 2** (Xitilon / D.E.X. Team) using a custom
 
 **Required version:** App ID 542350, build 10276307, `data.win` 9,699,116 bytes, SHA-256 `48a3fe7eefd7c258316dae463ddf255b477644bd0a00f3f8e7d892ae37b7bf1a`.
 
-**Install:** install the VPK; copy `data.win`, `Locale.ini`, `Music`, `Sounds`, `Patterns` and `Terrains` to `ux0:data/cone2/game/`; start the game (the console prepares the data on first launch). Optional, for the MANUAL entry: run `tools/manual.ps1` on Windows to turn your copy's PDF manuals into images, then copy the resulting `Manual` folder to `ux0:data/cone2/game/`. Requires `libshacccg.suprx` in `ur0:data/`.
+**Install:** install the VPK from [releases](https://github.com/Botarguirix/CastleofNOEscape2Vita/releases); copy `data.win`, `Locale.ini`, `Music`, `Sounds`, `Patterns` and `Terrains` to `ux0:data/cone2/game/`; start the game (the console prepares the data on first launch). Optional, for the MANUAL entry: run `tools/manual.ps1` on Windows to turn your copy's PDF manuals into images, then copy the resulting `Manual` folder to `ux0:data/cone2/game/`. Requires `libshacccg.suprx` in `ur0:data/`.
 
 **Controls:** D-pad/sticks move · ✕ attack/confirm · ○ mana attack · □ interact · START pause · SELECT MODS menu (VIEW glyph in RITUAL).
