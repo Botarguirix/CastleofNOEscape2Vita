@@ -34,6 +34,7 @@ Leyenda: ✅ visto en una Vita real · 🖥️ visto solo en PC o Vita3K · 🟡
 | 2026-12-23 | Vita3K con capturas, versión personal | vistos: compra de pociones, yunque, venta de armadura, trilero, tragaperras, las dos fases de Nikolai, opciones, hazañas, manual y menú en español, alemán, japonés y ruso; 290 s con mando aleatorio sin cierres |
 | 2026-12-23 | Manual en sus 10 idiomas | abre en todos: inglés, alemán, japonés, ruso, esloveno y ucraniano vistos en Vita3K; bielorruso, portugués y chino, en PC; griego, solo por el registro. La memoria del programa no crece al hojear (6 791 KB fijos); medida en la Vita en la fila siguiente |
 | 2026-12-23 | **Vita real, 444/222 MHz**: manual en inglés | abrir, pasar página, ampliar, desplazar y salir vistos con capturas; menú en español. Unas 85 páginas pasadas: montón fijo en 6 803 KB, VRAM libre mínima 50 MiB (sin bajar en los últimos 30 s), RAM libre mínima 110 MiB, 0 cortes de sonido. **Cada página tarda 0,27-0,50 s** en abrirse y la imagen se para ese rato (`tools/vitamanual.sh`) |
+| 2026-12-23 | **Vita real, 444/222 MHz**: manual con páginas en otro hilo | 74 cambios de página sin pasar de 34 ms por frame; los 6 parones de ~0,3 s coinciden con las 6 fotos de la prueba. Mostrar una página lista: 10,9 ms de media, 13,2 como mucho; prepararla: 0,36 s de media, 0,69 como mucho, en segundo plano. 40 aperturas y cierres rápidos sin fallos. Montón máximo 19 MiB (6-7 con el manual cerrado), VRAM libre mínima 53 MiB, RAM libre mínima 110 MiB, 0 cortes de sonido |
 | 2026-12-23 | Vita3K, versión pública con datos desde cero | conversión en 17 s, archivos idénticos a los anteriores; partida, pausa y CONTINUE sin cierres |
 | 2026-12-23 | Vita3K 4713 (OpenGL), VPK con AOT | ~60 fps en partida, con tirones sueltos |
 | 2026-12-23 | Vita3K 4713, VPK público (intérprete), con otros programas compilando | 32-50 fps |
@@ -42,7 +43,7 @@ Las cifras de Vita3K no dicen nada del rendimiento en la consola. En la Vita, co
 
 ## Decisiones pendientes
 
-- **MANUAL**: muestra las páginas de los PDF de tu copia, pasadas a PNG con `tools/manual.ps1`. ✅ Visto en la Vita (inglés); los otros idiomas, en PC o Vita3K. Las páginas vecinas se preparan en otro hilo para que pasar sea inmediato: 🖥️ PC y Vita3K, sin medir en la Vita (antes, 0,27-0,50 s por página). Sin las imágenes sale un aviso.
+- **MANUAL**: muestra las páginas de los PDF de tu copia, pasadas a PNG con `tools/manual.ps1`. ✅ Visto en la Vita (inglés); los otros idiomas, en PC o Vita3K. Las páginas vecinas se preparan en otro hilo para que pasar sea inmediato: ✅ medido en la Vita, a 60 fps (antes, 0,27-0,50 s parado por página). Sin las imágenes sale un aviso.
 
 ## Diferencias con el original
 
@@ -56,4 +57,3 @@ Las cifras de Vita3K no dicen nada del rendimiento en la consola. En la Vita, co
 
 1. Escuchar el sonido y probar el reposo en la Vita.
 2. Ver en la Vita la segunda fase de Nikolai, comprar pociones, vender la armadura y el yunque; jugar una partida normal entera (sin vida infinita).
-3. Medir en la Vita el nuevo paso de página de MANUAL.
