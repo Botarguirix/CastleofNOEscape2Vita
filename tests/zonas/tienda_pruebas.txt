@@ -1,0 +1,28 @@
+1400 info 120
+1400 vida 1
+1450 pon o_game money 900
+1450 vida 0
+1500 ir tienda 0
+1540 pon o_enemy hp 0
+1560 junto o_shopkeeper 0 0
+1575 pon o_enemy hp 0
+1590 pon o_hero hp 4
+1590 pon o_hero mp 0
+1900 ir tienda 1
+1940 pon o_enemy hp 0
+1960 junto o_shopkeeper 0 0
+1975 pon o_enemy hp 0
+1990 pon o_hero hp 4
+1990 pon o_hero mp 0
+2300 ir tienda 2
+2340 pon o_enemy hp 0
+2360 junto o_shopkeeper 0 0
+2375 pon o_enemy hp 0
+2390 pon o_hero hp 4
+2390 pon o_hero mp 0
+2660 ir tienda 0
+2680 vida 1
+2700 pon o_enemy hp 0
+2700 crea o_slot_machine 88 72
+2720 junto o_slot_machine 0 24
+2720 pon o_game money 900

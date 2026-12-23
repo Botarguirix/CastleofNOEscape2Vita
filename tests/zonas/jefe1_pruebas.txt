@@ -1,0 +1,52 @@
+1400 info 120
+1400 vida 1
+1450 ir jefe1
+1560 junto o_boss1 0 16
+1820 junto o_boss_super 0 20
+1910 junto o_boss_super 0 20
+2000 junto o_boss_super 0 20
+2090 junto o_boss_super 0 20
+2180 junto o_boss_super 0 20
+2270 junto o_boss_super 0 20
+2360 junto o_boss_super 0 20
+2450 junto o_boss_super 0 20
+2540 junto o_boss_super 0 20
+2630 junto o_boss_super 0 20
+2700 pon o_boss_super hp 1
+2720 junto o_boss_super 0 20
+2810 junto o_boss_super 0 20
+2900 junto o_boss_super 0 20
+2990 junto o_boss_super 0 20
+3080 junto o_boss_super 0 20
+3170 junto o_boss_super 0 20
+3260 junto o_boss_super 0 20
+3280 ir jefe1
+3300 crea o_boss1champ 88 60
+3350 junto o_boss_super 0 20
+3440 junto o_boss_super 0 20
+3530 junto o_boss_super 0 20
+3620 junto o_boss_super 0 20
+3710 junto o_boss_super 0 20
+3800 junto o_boss_super 0 20
+3890 junto o_boss_super 0 20
+3900 pon o_boss_super hp 0
+3980 junto o_boss_super 0 20
+3980 ir jefe1
+4000 crea o_boss1wolf 88 60
+4070 junto o_boss_super 0 20
+4160 junto o_boss_super 0 20
+4250 junto o_boss_super 0 20
+4340 junto o_boss_super 0 20
+4430 junto o_boss_super 0 20
+4500 pon o_boss_super hp 0
+4520 junto o_boss_super 0 20
+4580 ir jefe1
+4600 crea o_boss1shaman 88 60
+4610 junto o_boss_super 0 20
+4700 junto o_boss_super 0 20
+4790 junto o_boss_super 0 20
+4880 junto o_boss_super 0 20
+4970 junto o_boss_super 0 20
+5060 junto o_boss_super 0 20
+5100 pon o_boss_super hp 0
+5150 junto o_boss_super 0 20

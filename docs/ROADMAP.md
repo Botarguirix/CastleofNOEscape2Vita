@@ -1,0 +1,57 @@
+# Hoja de ruta
+
+Leyenda: ✅ visto en una Vita real · 🖥️ visto solo en PC o Vita3K · 🟡 hecho sin verificar · ⬜ sin empezar
+
+| Fase | Estado |
+|---|---|
+| Analizar el juego (GameMaker 2022.8+, bytecode 17, 21 salas, 168 objetos) | 🖥️ |
+| Convertir `data.win` (texturas QOI+BZip2 idénticas a la referencia) | 🖥️ |
+| Arranque, idioma, logo, intro, título, selección de héroe | ✅ |
+| RITUAL: símbolos, SELECT, salir con START y completar un ritual | ✅ |
+| Opciones y hazañas | 🖥️ |
+| Partida: salas, puertas, ataques, enemigos, muerte y reinicio | ✅ |
+| Pisos 1 a 6 | ✅ las 216 salas de un castillo recorridas con una prueba automática |
+| Los 17 enemigos | ✅ la prueba los creó todos; vistos varios en capturas (los 17, en PC) |
+| Los seis héroes | 🖥️ en PC; ✅ dos en la Vita |
+| Traducción a código nativo (AOT) igual al intérprete | 🖥️ semillas 1, 3 y 6 (5000 frames) y todas las pruebas de `tests/zonas` hasta los créditos |
+| Conversión en la propia consola con SHA-256 | ✅ unos 20-30 s, solo la primera vez |
+| Música y efectos | 🟡 en la Vita, 0 cortes según el registro; falta que alguien los escuche |
+| Pausa, guardar y CONTINUE | ✅ |
+| Tienda, venta de armadura, yunque, trilero y tragaperras | 🖥️ PC y Vita3K; en la Vita, trilero y tragaperras vistos y el resto ejecutado sin errores pero sin captura |
+| Los tres jefes intermedios y Nikolai (dos fases) | ✅ con vida infinita; la segunda fase de Nikolai, solo por el registro (sin captura) |
+| Final y créditos | ✅ |
+| Menú MODS y cambio de fuente | ✅ original y "Sistema negrita" |
+| Textos en los 34 idiomas | 🖥️ iguales al código original; vistos griego, checo y polaco (español ✅) |
+| Reposo de la consola (botón de encendido) y vuelta al juego | ⬜ |
+
+## Medidas
+
+| Fecha | Dónde | Resultado |
+|---|---|---|
+| 2026-12-23 | **Vita real** (PCH-1101, 444/222 MHz), versión personal con AOT | 60 fps: 14 903 de 14 911 frames de partida a tiempo; carga de unos 3,3 s al abrir y 0,75 s al empezar partida |
+| 2026-12-23 | **Vita real**, misma consola, versión pública (intérprete) | 60 fps: 5 568 de 5 573 a tiempo; 1,1 s al empezar partida |
+| 2026-12-23 | **Vita real**, versión personal, zonas (`tests/zonas`): jefes, final, ritual, tienda, seis pisos y enemigos | 60 fps: 32 547 de 32 565 frames de partida a tiempo; final y créditos 13 502 de 13 502; 0 cortes de sonido en el registro |
+| 2026-12-23 | Vita3K con capturas, versión personal | vistos: compra de pociones, yunque, venta de armadura, trilero, tragaperras, las dos fases de Nikolai, opciones, hazañas, manual y menú en español, alemán, japonés y ruso; 290 s con mando aleatorio sin cierres |
+| 2026-12-23 | Vita3K, versión pública con datos desde cero | conversión en 17 s, archivos idénticos a los anteriores; partida, pausa y CONTINUE sin cierres |
+| 2026-12-23 | Vita3K 4713 (OpenGL), VPK con AOT | ~60 fps en partida, con tirones sueltos |
+| 2026-12-23 | Vita3K 4713, VPK público (intérprete), con otros programas compilando | 32-50 fps |
+
+Las cifras de Vita3K no dicen nada del rendimiento en la consola. En la Vita, con jefes, final y los seis pisos, el montón del programa llegó a 18 MiB (31 en pruebas anteriores) y en el peor momento quedaban libres 53 MiB de VRAM (uso de unos 59 de 112 MiB) y 110 MiB de RAM.
+
+## Decisiones pendientes
+
+- **MANUAL**: muestra las páginas de los PDF de tu copia, pasadas a PNG con `tools/manual.ps1`. 🖥️ Visto en PC y Vita3K; sin ver en la Vita. Sin las imágenes sale un aviso.
+
+## Diferencias con el original
+
+- El juego pausa con el botón VIEW del mando; en la Vita es START.
+- La lista de idiomas está centrada para 960 píxeles de ancho.
+- En RITUAL, SELECT pone el símbolo VIEW (en PC se hace con la tecla Intro).
+- Los nombres de botones de Xbox ("(A)", "(VIEW)") se muestran como iconos de la Vita.
+- Los logros de Steam no existen; las hazañas del propio juego se guardan.
+
+## Próximos pasos
+
+1. Escuchar el sonido y probar el reposo en la Vita.
+2. Ver en la Vita la segunda fase de Nikolai, comprar pociones, vender la armadura y el yunque; jugar una partida normal entera (sin vida infinita).
+3. Ver MANUAL en la Vita.

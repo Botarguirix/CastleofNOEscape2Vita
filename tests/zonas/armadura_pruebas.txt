@@ -1,0 +1,25 @@
+1400 info 120
+1400 vida 1
+1450 ir tienda 0
+1460 pon o_enemy hp 0
+1465 pon o_enemy hp 0
+1470 lleva 120 120
+1480 crea o_armor 120 124
+1481 pon o_armor armor 3
+1481 pon o_armor max_armor 3
+1481 pon o_armor max_armor_real 3
+1520 pon o_game gems 9
+1530 crea o_anvil 120 60
+1540 lleva 120 80
+1950 ir tienda 1
+1960 pon o_enemy hp 0
+1965 pon o_enemy hp 0
+1970 junto o_shopkeeper 0 0
+2200 ir tienda 0
+2210 pon o_enemy hp 0
+2215 pon o_enemy hp 0
+2220 pon o_game money 900
+2225 crea o_shopkeeper 88 100
+2225 pon o_shopkeeper shoptype 5
+2230 lleva 88 100
+2795 junto o_shopkeeper_thimble 0 0
