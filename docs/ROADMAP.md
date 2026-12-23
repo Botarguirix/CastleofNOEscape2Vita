@@ -32,6 +32,7 @@ Leyenda: ✅ visto en una Vita real · 🖥️ visto solo en PC o Vita3K · 🟡
 | 2026-12-23 | **Vita real**, misma consola, versión pública (intérprete) | 60 fps: 5 568 de 5 573 a tiempo; 1,1 s al empezar partida |
 | 2026-12-23 | **Vita real**, versión personal, zonas (`tests/zonas`): jefes, final, ritual, tienda, seis pisos y enemigos | 60 fps: 32 547 de 32 565 frames de partida a tiempo; final y créditos 13 502 de 13 502; 0 cortes de sonido en el registro |
 | 2026-12-23 | Vita3K con capturas, versión personal | vistos: compra de pociones, yunque, venta de armadura, trilero, tragaperras, las dos fases de Nikolai, opciones, hazañas, manual y menú en español, alemán, japonés y ruso; 290 s con mando aleatorio sin cierres |
+| 2026-12-23 | Manual en sus 10 idiomas | abre en todos: inglés, alemán, japonés, ruso, esloveno y ucraniano vistos en Vita3K; bielorruso, portugués y chino, en PC; griego, solo por el registro. La memoria del programa no crece al hojear (6 791 KB fijos); la de texturas falta medirla en la Vita (`tests/zonas/hojear_mando.txt`) |
 | 2026-12-23 | Vita3K, versión pública con datos desde cero | conversión en 17 s, archivos idénticos a los anteriores; partida, pausa y CONTINUE sin cierres |
 | 2026-12-23 | Vita3K 4713 (OpenGL), VPK con AOT | ~60 fps en partida, con tirones sueltos |
 | 2026-12-23 | Vita3K 4713, VPK público (intérprete), con otros programas compilando | 32-50 fps |
