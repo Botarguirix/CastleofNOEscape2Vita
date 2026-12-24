@@ -12,13 +12,13 @@ Leyenda: ✅ visto en una Vita real · 🖥️ visto solo en PC o Vita3K · 🟡
 | Partida: salas, puertas, ataques, enemigos, muerte y reinicio | ✅ |
 | Pisos 1 a 6 | ✅ las 216 salas de un castillo recorridas con una prueba automática |
 | Los 17 enemigos | ✅ la prueba los creó todos; vistos varios en capturas (los 17, en PC) |
-| Los seis héroes | 🖥️ en PC; ✅ dos en la Vita |
+| Los seis héroes | 🖥️ en PC; ✅ al menos tres en la Vita |
 | Traducción a código nativo (AOT) igual al intérprete | 🖥️ semillas 1, 3 y 6 (5000 frames) y todas las pruebas de `tests/zonas` hasta los créditos |
 | Conversión en la propia consola con SHA-256 | ✅ unos 20-30 s, solo la primera vez |
 | Música y efectos | 🟡 en la Vita, 0 cortes según el registro; falta que alguien los escuche |
 | Pausa, guardar y CONTINUE | ✅ |
-| Tienda, venta de armadura, yunque, trilero y tragaperras | 🖥️ PC y Vita3K; en la Vita, trilero y tragaperras vistos y el resto ejecutado sin errores pero sin captura |
-| Los tres jefes intermedios y Nikolai (dos fases) | ✅ con vida infinita; la segunda fase de Nikolai, solo por el registro (sin captura) |
+| Tienda, venta de armadura, yunque, trilero y tragaperras | ✅ compra de pociones, yunque, trilero y tragaperras vistos en la Vita; 🖥️ venta de armadura solo en PC y Vita3K |
+| Los tres jefes intermedios y Nikolai (dos fases) | ✅ con vida infinita |
 | Final y créditos | ✅ |
 | Menú MODS y cambio de fuente | ✅ original y "Sistema negrita" |
 | Textos en los 34 idiomas | 🖥️ iguales al código original; vistos griego, checo y polaco (español ✅) |
@@ -39,6 +39,7 @@ Leyenda: ✅ visto en una Vita real · 🖥️ visto solo en PC o Vita3K · 🟡
 | 2026-12-23 | Vita3K, versión pública con datos desde cero | conversión en 17 s, archivos idénticos a los anteriores; partida, pausa y CONTINUE sin cierres |
 | 2026-12-23 | Vita3K 4713 (OpenGL), VPK con AOT | ~60 fps en partida, con tirones sueltos |
 | 2026-12-23 | Vita3K 4713, VPK público (intérprete), con otros programas compilando | 32-50 fps |
+| 2026-12-24 | **Vita real** (444/222), versión personal, con capturas | vistos: compra de pociones, yunque, trilero, tragaperras, Nikolai hasta el final y tres héroes; final y créditos según el registro; 0 cortes de sonido en el registro; la tienda de la prueba de armadura no ofreció comprarla |
 
 Las cifras de Vita3K no dicen nada del rendimiento en la consola. En la Vita, con jefes, final y los seis pisos, el montón del programa llegó a 18 MiB (31 en pruebas anteriores) y en el peor momento quedaban libres 53 MiB de VRAM (uso de unos 59 de 112 MiB) y 110 MiB de RAM.
 
@@ -57,4 +58,4 @@ Las cifras de Vita3K no dicen nada del rendimiento en la consola. En la Vita, co
 ## Próximos pasos
 
 1. Escuchar el sonido y probar el reposo en la Vita.
-2. Ver en la Vita la segunda fase de Nikolai, comprar pociones, vender la armadura y el yunque; jugar una partida normal entera (sin vida infinita).
+2. Ver en la Vita la venta de la armadura; jugar una partida normal entera (sin vida infinita).
