@@ -17,7 +17,7 @@ Leyenda: ✅ visto en una Vita real · 🖥️ visto solo en PC o Vita3K · 🟡
 | Conversión en la propia consola con SHA-256 | ✅ unos 20-30 s, solo la primera vez |
 | Música y efectos | 🟡 en la Vita, 0 cortes según el registro; falta que alguien los escuche |
 | Pausa, guardar y CONTINUE | ✅ |
-| Tienda, venta de armadura, yunque, trilero y tragaperras | ✅ compra de pociones, yunque, trilero y tragaperras vistos en la Vita; 🖥️ venta de armadura solo en PC y Vita3K |
+| Tienda, venta de armadura, yunque, trilero y tragaperras | ✅ vistos en la Vita |
 | Los tres jefes intermedios y Nikolai (dos fases) | ✅ con vida infinita |
 | Final y créditos | ✅ |
 | Menú MODS y cambio de fuente | ✅ original y "Sistema negrita" |
@@ -40,6 +40,7 @@ Leyenda: ✅ visto en una Vita real · 🖥️ visto solo en PC o Vita3K · 🟡
 | 2026-12-23 | Vita3K 4713 (OpenGL), VPK con AOT | ~60 fps en partida, con tirones sueltos |
 | 2026-12-23 | Vita3K 4713, VPK público (intérprete), con otros programas compilando | 32-50 fps |
 | 2026-12-24 | **Vita real** (444/222), versión personal, con capturas | vistos: compra de pociones, yunque, trilero, tragaperras, Nikolai hasta el final y tres héroes; final y créditos según el registro; 0 cortes de sonido en el registro; la tienda de la prueba de armadura no ofreció comprarla |
+| 2026-12-25 | **Vita real** (444/222), versión personal, con capturas | vista la venta de la armadura (tienda de tipo 2 forzada): sale la oferta, al aceptarla desaparece la armadura; 0 cortes de sonido en el registro |
 
 Las cifras de Vita3K no dicen nada del rendimiento en la consola. En la Vita, con jefes, final y los seis pisos, el montón del programa llegó a 18 MiB (31 en pruebas anteriores) y en el peor momento quedaban libres 53 MiB de VRAM (uso de unos 59 de 112 MiB) y 110 MiB de RAM.
 
@@ -58,4 +59,4 @@ Las cifras de Vita3K no dicen nada del rendimiento en la consola. En la Vita, co
 ## Próximos pasos
 
 1. Escuchar el sonido y probar el reposo en la Vita.
-2. Ver en la Vita la venta de la armadura; jugar una partida normal entera (sin vida infinita).
+2. Jugar una partida normal entera (sin vida infinita).
